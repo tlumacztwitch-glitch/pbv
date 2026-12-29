@@ -1,1 +1,1 @@
-{"name": "pbv — Теория государства и права", "short_name": "pbv", "description": "Офлайн-тренажёр по ТГП", "start_url": "./index.html", "display": "standalone", "background_color": "#001821", "theme_color": "#002633", "lang": "ru"}
+{"name": "pbv — ТГП", "short_name": "pbv", "start_url": "./index.html", "display": "standalone", "theme_color": "#002633", "background_color": "#001922", "lang": "ru"}
